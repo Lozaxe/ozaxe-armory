@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-27T23:38:31.815623+00:00",
+  "updated": "2026-12-28T03:21:05.978446+00:00",
   "base": {
     "health": "",
-    "mana": "6",
+    "mana": "8",
     "stamina": "",
     "strength": "",
     "agility": "",
@@ -24,7 +24,7 @@
     "crit": ""
   },
   "defense": {
-    "armor": "6",
+    "armor": "8",
     "dodge": "",
     "parry": "",
     "block": "",
